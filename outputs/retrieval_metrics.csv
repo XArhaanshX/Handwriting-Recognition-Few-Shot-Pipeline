@@ -1,0 +1,4 @@
+seed_id,class,method,p_10,p_20,p_50
+14,lowercase_a,HOG,1.0,0.75,0
+202,uppercase_A,HOG,0.7,0.45,0
+1232,lowercase_a,HOG,1.0,0.8,0

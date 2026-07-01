@@ -1,0 +1,69 @@
+{
+    "para_1": {
+        "text": "Amazon announced a new package for data analysis. The application allows teams to manage large amounts of data efficiently.",
+        "confidence": "High",
+        "flags": []
+    },
+    "para_2": {
+        "text": "Artificial Intelligence and machine learning are advancing rapidly. Many analysts use data to make accurate decisions every day.",
+        "confidence": "High",
+        "flags": []
+    },
+    "para_3": {
+        "text": "A small startup created an application for automated scheduling. The platform adapts quickly and scales across many departments.",
+        "confidence": "High",
+        "flags": []
+    },
+    "para_4": {
+        "text": "Data scientists analyze patterns and anomalies in large datasets. Accurate analysis often leads to actionable insights.",
+        "confidence": "High",
+        "flags": []
+    },
+    "para_5": {
+        "text": "Apple released an advanced device with amazing battery life. Many users appreciate the balance between performance and accessibility.",
+        "confidence": "High",
+        "flags": []
+    },
+    "para_6": {
+        "text": "Aaron enjoys studying algorithms and mathematical concepts. A strong foundation in algebra and analysis makes learning easier.",
+        "confidence": "High",
+        "flags": []
+    },
+    "para_7": {
+        "text": "Australia and Austria are amazing places. Apple introduced an advanced application.",
+        "confidence": "High",
+        "flags": []
+    },
+    "para_8": {
+        "text": "Ava and Amelia Attended an academic event. Artificial agents are advancing rapidly.",
+        "confidence": "Medium",
+        "flags": [
+            {
+                "type": "capitalization_uncertainty",
+                "word": "Attended",
+                "reason": "Unusual mid-sentence capitalization, but visually matches the image stroke."
+            }
+        ]
+    },
+    "para_9": {
+        "text": "Aaron and Arhaarsh arrived at Atlanta. Amazon announced Another Acquisition.",
+        "confidence": "Medium",
+        "flags": [
+            {
+                "type": "spelling_uncertainty",
+                "word": "Arhaarsh",
+                "reason": "Uncommon name, spelling transcribed exactly as it appears in strokes."
+            },
+            {
+                "type": "capitalization_uncertainty",
+                "word": "Another",
+                "reason": "Appears capitalized visually."
+            },
+            {
+                "type": "capitalization_uncertainty",
+                "word": "Acquisition",
+                "reason": "Appears capitalized visually."
+            }
+        ]
+    }
+}

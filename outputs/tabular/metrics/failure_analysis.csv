@@ -1,0 +1,12 @@
+candidate_id,true_class,predicted_class,fold,error_category,aspect_ratio,area
+202,uppercase_A,lowercase_a,fold_1,Class Confusion / Ambiguous,0.75,282
+289,uppercase_A,lowercase_a,fold_1,Merged Symbols,2.333333333333333,453
+1147,uppercase_A,lowercase_a,fold_1,Class Confusion / Ambiguous,1.3953488372093024,610
+1321,lowercase_a,uppercase_A,fold_2,Class Confusion / Ambiguous,0.9523809523809524,488
+278,uppercase_A,lowercase_a,fold_3,Merged Symbols,2.2432432432432434,787
+301,negative,lowercase_a,fold_3,Merged Symbols,1.7647058823529411,164
+86,negative,uppercase_A,fold_4,Merged Symbols,2.206896551724138,439
+689,negative,uppercase_A,fold_4,Noise/Punctuation,1.5,35
+982,uppercase_A,lowercase_a,fold_4,Merged Symbols,1.807692307692308,352
+1271,uppercase_A,lowercase_a,fold_4,Class Confusion / Ambiguous,1.0769230769230769,599
+390,uppercase_A,lowercase_a,fold_5,Class Confusion / Ambiguous,0.9743589743589745,284
